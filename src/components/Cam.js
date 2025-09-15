@@ -156,15 +156,15 @@ const styles = StyleSheet.create({
   },
   absolute: {
     position: 'absolute',
-    width: '100%',
-    height: '100%',
+    width: '25%',
+    height: '25%',
     left: 0,
     top: 0,
   },
   image: {
-    // width: '120%',
-    // height: '120%',
-    // marginLeft: -40,
-    // marginTop: -40,
+    width: '120%',
+    height: '120%',
+    marginLeft: -40,
+    marginTop: -40,
   }
 })
