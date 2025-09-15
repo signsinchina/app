@@ -111,9 +111,9 @@ export default class MainBoard extends Component {
   componentWillReceiveProps(newProps) {
     if (newProps.mode !== this.props.mode) {
       if (newProps.mode ===  'capture') {
-        this.shiftRight()
-      } else if (this.props.mode === 'capture') {
         this.shiftLeft()
+      } else if (this.props.mode === 'capture') {
+        this.shiftRight()
       }
     }
   }
